@@ -81,3 +81,4 @@ Diese Sammlung ist wenig strukturiert, soll aber einen ersten Überblick über m
 - Ist der Rechtsstreit entscheidungsreif, stellt das Basisdokument den Tatbestand der Entscheidung dar
 - Das Basisdokument enthält den vollständigen Sachvortrag, wobei sich durch die Gegenüberstellung ergibt, ob es sich um streitigen oder unstreitigen Vortrag handelt
 
+_(hinzugefügt von MS, 14.05.)_
