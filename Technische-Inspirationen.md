@@ -77,4 +77,7 @@ z.B. Markdown
 - vereinfachte Auszeichnungssprache 
 - Die Syntax wird hier erklärt: [https://www.markdownguide.org/basic-syntax](https://www.markdownguide.org/basic-syntax)
 - Formatierungsmöglichkeiten: fett, kursiv, Überschrift (verschiedene Ebenen), Verlinkungen, Listen (bullet point), Zitate, … 
-- In diesem Online-Editor kann man Markdown ausprobieren: [https://stackedit.io/app](https://stackedit.io/app)  
+- In diesem Online-Editor kann man Markdown ausprobieren: [https://stackedit.io/app](https://stackedit.io/app) 
+
+_(hinzugefügt von MS, 14.05.21)_
+ 
