@@ -2,14 +2,27 @@ Welcome to the PS-Basisdokument wiki!
 
 Please note that all information is added here in german.
 
+***
+
 Im Wiki sind folgende Informationen zu finden:
 
-1. Projekt-Log
+**Projekt-Log**
 
-- hier ist das möglichst aktuelle Projekt-Log zu finden
+- [hier](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Projekt-Log) ist das möglichst aktuelle Projekt-Log zu finden
+- das Projekt-Log dient der Dokumentation des Projekts
 
-2. Anforderungen
+**Anforderungen**
 
-- Anforderungen aus dem Dikussionspapier
+- [Anforderungen aus dem Dikussionspapier](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Anforderungen-aus-dem-Diskussionspapier)
+- [Anforderungen und Ideen aus weiterer Literatur](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Anforderungen-und-Ideen-aus-weiterer-Literatur)
 - Interview-Leitfaden
-- ...
+- strukturierte Anforderungssammlung
+
+**Bedenken und Probleme**
+
+- [Bedenken aus der Anwaltschaft](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Bedenken-aus-der-Anwaltschaft)
+
+**Technische Inspirationen**
+
+- bestehende Tools können in Teilaspekten als Inspirationsquelle für das digitale Basisdokument genutzt werden
+- eine Sammlung dieser Tools und Ideen ist [hier](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Technische-Inspirationen) hinterlegt
