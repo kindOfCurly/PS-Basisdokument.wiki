@@ -15,7 +15,7 @@ Im Wiki sind folgende Informationen zu finden:
 
 - [Anforderungen aus dem Dikussionspapier](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Anforderungen-aus-dem-Diskussionspapier)
 - [Anforderungen und Ideen aus weiterer Literatur](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Anforderungen-und-Ideen-aus-weiterer-Literatur)
-- Interview-Leitfaden
+- [Interviews mit Richter:innen zur Anforderungserhebung](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Interviews-zur-Anforderungserhebung)
 - strukturierte Anforderungssammlung
 
 **Bedenken und Probleme**
