@@ -55,13 +55,32 @@ Folgende **Meilensteine** sind für das Forschungsprojekt auf Seiten der Medieni
 - Präsentation des finalen Prototypen
   - nach längerer Phase der Implementierung/weiteren Ausarbeitung
 
-**Verständnis der Thematik**
+### Verständnis der Thematik
 
 Zu Beginn der Projektphase stand für die beteiligten Medieninformatiker:innen die Einarbeitung in die fachfremde Thematik.
 
 In einem KickOff-Meeting wurden Grundlagen des Zivilprozesses, insbesondere die Einführung in die Funktion des Tatbestands und die richterlichen Aufgaben bei dessen Abfassung, sowie der Vorschlag des Basisdokuments vorgestellt.
 
 Zur weiteren Einarbeitung beschäftigten sich interdisziplinäre Kleingruppen mit jeweils einer Musterakte. So konnten die Medieninformatiker:innen einen Einblick in den Ablauf des Zivilprozess und die richterliche Arbeit innerhalb des Prozesses gewinnen.
+
+### Projektmanagement
+
+Im Rahmen des Projekts sollte Projektmanagement-Software genutzt werden.
+
+Wegen fehlender Erfahrung war das Projektteam darauf angewiesen, verschiedene Tools zu explorieren und eine Wahl zu treffen.
+Diese Wahl fiel auf das dedizierte Projektmanagement-Tool [asana](https://asana.com/de). In asana lassen sich Aufgaben und Meilensteine anlegen und zuweisen. Die Aufgaben werden als Liste, Board oder Zeitleiste bzw. im Kalender angezeigt. Dokumente können angehängt, aber nicht bearbeitet werden.
+
+![Asana: Aufgaben im Board](https://user-images.githubusercontent.com/40853256/119517413-e1ae8180-bd77-11eb-810c-4f7e675ae757.jpg)
+
+![Asana: Detailansicht einer Aufgabe](https://user-images.githubusercontent.com/40853256/119517405-deb39100-bd77-11eb-9146-84c073e9e83b.jpg)
+
+Schon in den ersten Wochen der Projektphase wurde klar, dass im Projektverlauf viele zusätzliche Dokumente entstehen würden. Dass asana keine Möglichkeit der Arbeit an Dokumenten bietet - schon gar nicht der kollaborativen - stellte sich als deutliches Manko heraus.
+
+Dieses Problem führte zu einer Umstellung auf github als Projektmanagement-Tool.
+In github lassen sich ebenfalls Aufgaben (issues) anlegen und zuweisen. Meilensteine können erstellt und Aufgaben den Meilensteinen zugeordnet werden. Einen großen (für uns entscheidenden) Mehrwert bietet das Wiki dieses Repos. Hier können alle dokument-artigen Inhalte strukturiert gesammelt werden.
+Es ist dabei jederzeit nachvollziehbar, wer von uns Aufgaben erledigt oder Inhalte hinzugefügt hat.
+Auch für die Entwicklung des Prototypen kann eventuell das Repository genutzt werden.
+In github können einzelne Aufgaben nicht mit einer Frist versehen werden. Die zugeordneten Meilensteine enthalten jedoch eine Frist, sodass der Projektverlauf trotzdem klar ist. Ob und inwieweit das ein Problem für das Projektmanagement ist, bleibt abzusehen.
 
 ## Anforderungserhebung
 
@@ -79,15 +98,31 @@ Aus Besprechungsnotizen (KickOff- und Musterakten-Besprechung) konnten ebenfalls
 
 **Anforderungen aus Interviews**
 
-Um die Arbeitsweise und Anforderungen der Richter:innen (zentrale Nutzer:innen-Gruppe) genauer zu verstehen, wurden mit X beteiligten Richter:innen semi-strukturierte Interviews geführt.
+Um die Arbeitsweise und Anforderungen der Richter:innen (zentrale Nutzer:innen-Gruppe) genauer zu verstehen, wurden mit drei beteiligten Richter:innen und einem außenstehenden Richter semi-strukturierte Interviews geführt.
 
-TODO: Interviewleitfaden und -protokolle sind [hier]() hinterlegt.
+Interviewleitfaden und -protokolle sind [hier](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Interviews-zur-Anforderungserhebung) hinterlegt.
 
 Eine Fokusgruppe wäre womöglich interaktiver und kreativer verlaufen als Interviews. Da eine Fokusgruppe online jedoch schwieriger umzusetzen und Termine mit mehreren beschäftigten Menschen schwer zu kooridnieren sind, fiel die Wahl auf Interviews.
 
+Die Interviews erwiesen sich als enorm nützlich, um die Arbeitsweise der Richter:innen zu verstehen und nachzuvollziehen wie sie bei der Erstellung der aktuell genutzten "Relationstabellen" vorgehen. Die Richter:innen konnten außerdem unabhängig voneinander ihre Ideen und Wünsche in Bezug auf das Basisdokument äußern, was zu durchaus verschiedenen Schwerpunkten in den Interviews führte.
+Als besonders interessant und für die Anforderungen wichtig stellten sich die verschiedenen Positionen heraus, die die Richter:innen jeweils innehaben.
+
 **Aufbereitung der gesammelten Anforderungen**
 
-TODO: in welcher Form? wichtigste Anforderungen hier aufführen?
+Die in den Interviews gesammelten Anforderungen der Richter:innen an das digitale Basisdokument wurden in einem digitalen [Affinitätsdiagramm](https://de.wikipedia.org/wiki/Affinit%C3%A4tsdiagramm) aufbereitet und präsentiert. Dazu wurde das Tool [MURAL](https://www.mural.co/) genutzt.
+
+Dazu wurden die einzelnen Anforderungen in einem ersten Schritt aus den Interview-Protokollen gesammelt. Jede Anforderungen wurde auf ein Kärtchen geschrieben und per Farbe einer:m Richter:in zugeordnet. Dabei wurde markiert, ob die Anforderung aus der Arbeit mit der Tabelle, der Akte oder eigenen Notizen abgeleitet ist oder direkt für das Basisdokument geäußert wurde.
+
+![MURAL: Sammlung der Anforderungen aus den Interviews.](https://user-images.githubusercontent.com/40853256/119521080-1c65e900-bd7b-11eb-8480-8a7ac7e6ab7f.jpg)
+
+In einem zweiten Schritt wurden die Anforderungen in Kategorien sortiert und Mehrfachnennungen gruppiert. Es ergeben sich die folgenden Kategorien:
+
+![MURAL: Strukturierung/Kategorisierung der Anforderungen.](https://user-images.githubusercontent.com/40853256/119521085-1e2fac80-bd7b-11eb-8680-7433382d039d.jpg)
+
+Im letzten Schritt wurden die Mehrfachnennungen zusammengefasst und durch die farbigen Punkte als Mehrfachnennungen markiert. Diese Markierung können für eine mögliche Gewichtung oder Priorisierung der Anforderungen berücksichtigt werden.
+Die Anforderungen in dieser letzten Ansicht sind alle auf das Basisdokument bezogen (egal, ob sie ursprünglich aus der Arbeit mit Tabelle/Akte/Notizen abzuleiten sind).
+
+![MURAL: Zusammenfassung der Anforderungen.](https://user-images.githubusercontent.com/40853256/119521089-1f60d980-bd7b-11eb-8f7f-edb8d504ad34.jpg)
 
 
 **Technische Inspirationen**
