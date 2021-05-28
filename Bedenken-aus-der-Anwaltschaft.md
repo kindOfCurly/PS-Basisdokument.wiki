@@ -8,7 +8,15 @@
 - zu starke Strukturvorgabe
 - Klägerseite gibt Struktur vor, Gegenseite muss sich dann daran halten
 
-TODO: Diskussionspapier dahingehend durchsuchen?
+**Bedenken aus der Besprechung der richterlichen Anforderungen**
+- Arbeit von Anwält:innen wird stundenweise abgerechnet
+  - aber: im Zivilprozess häufig nach Streitwert
+  - aber: Erfolgshonorar wird evtl. verboten/beschnitten
+- aktuelle viele Artikel dazu im Anwaltsblatt, z.B. [hier](https://anwaltsblatt.anwaltverein.de/de/anwaeltinnen-anwaelte/anwaltspraxis/modernisierung-des-zivilprozesses-kommt-der-grosse-aufschlag)
+- "Mandanten beeindrucken mit tollem Schriftsatz"
+  - reelles Problem! Anwält:in muss präsentieren!
 
+**Da die andere Projektgruppe der MI sich der Anwaltsperspektive im Basisdokument widmet, werden hier nicht alle Gegenargumente erschöpfend gesammelt.**
 
 _(hinzugefügt von MS, 14.05.21)_
+_(ergänzt von MS, 28.05.2021)_
