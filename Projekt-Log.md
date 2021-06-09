@@ -86,17 +86,17 @@ In github können einzelne Aufgaben nicht mit einer Frist versehen werden. Die z
 
 Zur Erhebung der Anforderungen wurden (wie im Meilensteinplan ersichtlich) verschiedene Quellen und Methoden genutzt.
 
-**Anforderungen aus verfügbarer Literatur**
+### Anforderungen aus verfügbarer Literatur
 
 In einem ersten Schritt wurden mögliche Anforderungen aus dem [Diskussionspapier](https://brak.de/zur-rechtspolitik/newsletter/nachrichten-aus-berlin/2021/ausgabe-2-2021-v-2712021/modernisierung-des-zivilprozesses-diskussionspapier-der-olg-praesidenten/) der Arbeitsgruppe zusammengetragen. Diese Sammlung ist [hier](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Anforderungen-aus-dem-Diskussionspapier) hinterlegt.
 
 Auch aus weiteren Quellen wurden mögliche Anforderungen gesammelt ([hier](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Anforderungen-und-Ideen-aus-weiterer-Literatur) festgehalten).
 
-**Anforderungen aus Besprechungen**
+### Anforderungen aus Besprechungen
 
 Aus Besprechungsnotizen (KickOff- und Musterakten-Besprechung) konnten ebenfalls einige Anforderungen gewonnen werden. Diese Anforderungen sind nicht seperat festgehalten, fließen aber in die finale Sammlung von Anforderungen ein.
 
-**Anforderungen aus Interviews**
+### Anforderungen aus Interviews
 
 Um die Arbeitsweise und Anforderungen der Richter:innen (zentrale Nutzer:innen-Gruppe) genauer zu verstehen, wurden mit drei beteiligten Richter:innen und einem außenstehenden Richter semi-strukturierte Interviews geführt.
 
@@ -107,25 +107,39 @@ Eine Fokusgruppe wäre womöglich interaktiver und kreativer verlaufen als Inter
 Die Interviews erwiesen sich als enorm nützlich, um die Arbeitsweise der Richter:innen zu verstehen und nachzuvollziehen wie sie bei der Erstellung der aktuell genutzten "Relationstabellen" vorgehen. Die Richter:innen konnten außerdem unabhängig voneinander ihre Ideen und Wünsche in Bezug auf das Basisdokument äußern, was zu durchaus verschiedenen Schwerpunkten in den Interviews führte.
 Als besonders interessant und für die Anforderungen wichtig stellten sich die verschiedenen Positionen heraus, die die Richter:innen jeweils innehaben.
 
-**Aufbereitung der gesammelten Anforderungen**
+### Aufbereitung der Anforderungen aus den Interviews
 
 Die in den Interviews gesammelten Anforderungen der Richter:innen an das digitale Basisdokument wurden in einem digitalen [Affinitätsdiagramm](https://de.wikipedia.org/wiki/Affinit%C3%A4tsdiagramm) aufbereitet und präsentiert. Dazu wurde das Tool [MURAL](https://www.mural.co/) genutzt.
 
+![MURAL: Screenshot des Online-Tools im Browser.](https://user-images.githubusercontent.com/40853256/121354293-09344b00-c92f-11eb-831b-32c57a936e23.jpg)
+
 Dazu wurden die einzelnen Anforderungen in einem ersten Schritt aus den Interview-Protokollen gesammelt. Jede Anforderungen wurde auf ein Kärtchen geschrieben und per Farbe einer:m Richter:in zugeordnet. Dabei wurde markiert, ob die Anforderung aus der Arbeit mit der Tabelle, der Akte oder eigenen Notizen abgeleitet ist oder direkt für das Basisdokument geäußert wurde.
 
-![MURAL: Sammlung der Anforderungen aus den Interviews.](https://user-images.githubusercontent.com/40853256/119521080-1c65e900-bd7b-11eb-8480-8a7ac7e6ab7f.jpg)
+![MURAL: Sammlung der Anforderungen aus den Interviews.](https://user-images.githubusercontent.com/40853256/121353848-9a56f200-c92e-11eb-8ae0-c1e966b657aa.jpg)
 
-In einem zweiten Schritt wurden die Anforderungen in Kategorien sortiert und Mehrfachnennungen gruppiert. Es ergeben sich die folgenden Kategorien:
+In einem zweiten Schritt wurden die Anforderungen in Kategorien sortiert und Mehrfachnennungen gruppiert. Es ergeben sich die folgenden Kategorien: Verlinkungen, Strukturierung, Anmerkungen, Versionskontrolle, Nutzungskontext, kollaboratives Arbeiten, Automatisierung.
 
-![MURAL: Strukturierung/Kategorisierung der Anforderungen.](https://user-images.githubusercontent.com/40853256/119521085-1e2fac80-bd7b-11eb-8680-7433382d039d.jpg)
+![MURAL: Strukturierung/Kategorisierung der Anforderungen.](https://user-images.githubusercontent.com/40853256/121353915-a8a50e00-c92e-11eb-8e91-b71f118eb862.jpg)
 
 Im letzten Schritt wurden die Mehrfachnennungen zusammengefasst und durch die farbigen Punkte als Mehrfachnennungen markiert. Diese Markierung können für eine mögliche Gewichtung oder Priorisierung der Anforderungen berücksichtigt werden.
 Die Anforderungen in dieser letzten Ansicht sind alle auf das Basisdokument bezogen (egal, ob sie ursprünglich aus der Arbeit mit Tabelle/Akte/Notizen abzuleiten sind).
 
-![MURAL: Zusammenfassung der Anforderungen.](https://user-images.githubusercontent.com/40853256/119521089-1f60d980-bd7b-11eb-8f7f-edb8d504ad34.jpg)
+![MURAL: Zusammenfassung der Anforderungen.](https://user-images.githubusercontent.com/40853256/121353989-bd81a180-c92e-11eb-90b3-a6abece55506.jpg)
+
+Die so aufbereiteten Anforderungen wurden in einer Besprechung der Forschungsgruppe vorgestellt (Meilensteinmeeting am 25. Mai).
 
 
-**Technische Inspirationen**
+### Aufbereitung der gesammelten Anforderungen
+
+Zur Aufbereitung der gesammelten Anforderungen wurde eine Tabelle angelegt, die [hier](https://docs.google.com/spreadsheets/d/1PruNY3JfcgsTzTDDnZMD1hpVrrQejNarLHUNMlkKXrI/edit?usp=sharing) zu finden ist.
+Auf zwei Tabellenblättern sind dort die gesammelten Anforderungen der Richter:innen und Anwält:innen hinterlegt.
+
+Die Anforderungen wurden in Form von _user stories_ aufbereitet und in Kategorien gegliedert.
+
+_todo:_ vervollständigen!
+
+
+### Technische Inspirationen
 
 Neben den Anforderungen an das Basisdokument wurden auch technische Inspirationen bzw. bestehende Tools, die als Inspiration für verschiedene Aspekte des Basisdokuments dienen können, gesammelt. Diese Sammlung ist [hier](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Technische-Inspirationen) hinterlegt.
 
