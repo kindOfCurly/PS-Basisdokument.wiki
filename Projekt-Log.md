@@ -132,11 +132,13 @@ Die so aufbereiteten Anforderungen wurden in einer Besprechung der Forschungsgru
 ### Aufbereitung der gesammelten Anforderungen
 
 Zur Aufbereitung der gesammelten Anforderungen wurde eine Tabelle angelegt, die [hier](https://docs.google.com/spreadsheets/d/1PruNY3JfcgsTzTDDnZMD1hpVrrQejNarLHUNMlkKXrI/edit?usp=sharing) zu finden ist.
-Auf zwei Tabellenblättern sind dort die gesammelten Anforderungen der Richter:innen und Anwält:innen hinterlegt.
+Auf zwei Tabellenblättern sind dort die gesammelten Anforderungen der Richter:innen und Anwält:innen mit Angabe der jeweiligen Quelle hinterlegt.
 
 Die Anforderungen wurden in Form von _user stories_ aufbereitet und in Kategorien gegliedert.
 
-_todo:_ vervollständigen!
+Die Priorisierung der Anforderungen wurde von den drei am Projekt beteiligten Richter:innen vorgenommen.
+
+Diese systematische Sammlung bildet das Endergebnis der Anforderungserhebung.
 
 
 ### Technische Inspirationen
@@ -144,6 +146,42 @@ _todo:_ vervollständigen!
 Neben den Anforderungen an das Basisdokument wurden auch technische Inspirationen bzw. bestehende Tools, die als Inspiration für verschiedene Aspekte des Basisdokuments dienen können, gesammelt. Diese Sammlung ist [hier](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Technische-Inspirationen) hinterlegt.
 
 
-## Erster Prototyp
+## Erster Prototyp: Papier
 
-## Evaluation des Prototyp
+Basierend auf den Anforderungen und deren Priorisierung ([hier](https://docs.google.com/spreadsheets/d/1PruNY3JfcgsTzTDDnZMD1hpVrrQejNarLHUNMlkKXrI/edit?usp=sharing) hinterlegt) wurde iterativ ein Papierprototyp erstellt.
+
+Der Fokus lag dabei auf der privaten Ansicht des Basisdokuments. Aus Sicht der Richter:innen (Schwerpunkt dieser Arbeit) ist dieser Bereich besonders relevant. Die Ansicht der öffentlichen Version ist außerdem aus der privaten ersichtlich - in unserer Vorstellung enthält sie quasi die gleichen Elemente (Parteivortrag und Hinweise), ist aber durch Richter:innen nicht veränderbar.
+
+### Erster Entwurf
+
+![Erster_Entwurf](https://user-images.githubusercontent.com/40853256/123601977-936a2380-d7f8-11eb-8bbd-d3af2349a9a3.jpg)
+
+Dieser erste Entwurf wurde gemeinsam überarbeitet (siehe blaue Anmerkungen im Bild), sodass im nächsten Schritt ein überarbeiteter Prototyp entstand.
+
+### Überarbeiteter Prototyp
+
+Dieser Entwurf wurde um eine **Startseite** bzw. **Landing Page** ergänzt:
+
+![Startseite](https://user-images.githubusercontent.com/40853256/123602465-0d9aa800-d7f9-11eb-917e-97822e38b60b.jpg)
+
+Die **private Ansicht** wurde überarbeitet und um zwei Reiter für Lesezeichen und angehängte Dateien ergänzt.
+Weitere geplante Änderungen, die im Gruppengespräch aufkamen, sind rot markiert.
+
+Es sei darauf hingewiesen, dass der Papierprototyp mehrere Aktionen gleichzeitig darstellt (also mehrere Aktionen, die auf Klick oder Hover in verschiedenen Bereichen passieren).
+
+![BD_privat_Anmerkungen](https://user-images.githubusercontent.com/40853256/123603111-d4166c80-d7f9-11eb-9c93-ba4013974d1b.jpg)
+
+![BD_privat_Lesezeichen](https://user-images.githubusercontent.com/40853256/123603322-0f18a000-d7fa-11eb-97d6-e500dff1bd86.jpg)
+
+![BD_privat_Dateien](https://user-images.githubusercontent.com/40853256/123603363-193a9e80-d7fa-11eb-8ace-d9b1f7e6b23f.jpg)
+
+Dieser Prototyp dient als Grundlage für die Erstellung eines digitalen Prototypen.
+
+_todo_ Auch in der ganzen Gruppe besprochen? Oder nur in der Sprechstunde?
+
+
+## Digitale Umsetzung der Prototypen
+
+Zur Umsetzung des digitalen Prototypen nutzen wir das Online-Tool [figma](https://www.figma.com).
+
+Die kostenlose Version ist zeitlich nicht begrenzt und unterstützt ein Teamprojekt. Diese beiden Kriterien waren für uns entscheidend - besonders auch die Möglichkeit zu kollaborativer Zusammenarbeit schien uns sehr wichtig.
