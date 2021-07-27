@@ -1,4 +1,4 @@
-_Kurs: Praxisseminar (Medieninformatik M.Sc.) im Sommersemester 2021_ --- _Kursleitung: Christian Wolff, Jakob Fehle_
+_Kurs: Praxisseminar (Medieninformatik M.Sc.) im Sommersemester 2021_ --- _Kursleitung: Prof. Dr. Christian Wolff, M.Sc. Jakob Fehle_
 
 _Projektteam: Sebastian Hahn, Isabell Röhr, Marie Sautmann_
 
@@ -48,7 +48,7 @@ Folgende **Meilensteine** sind für das Forschungsprojekt auf Seiten der Medieni
   - Vorbereitung: Gesammelte Anforderungen werden konsolidiert (nach Rolle und Themen gliedern)
   - Treffen: Anforderungen werden durchgesprochen und priorisiert, das weitere Vorgehen wird festgelegt
 - Designphase/Prototyping
-  - Anforderungen werden in Sketches umgesetzte und durch Feedback verfeinert
+  - Anforderungen werden in Sketches umgesetzt und durch Feedback verfeinert
 - Präsentation erster Lösungen
   - Prototypen-Sketches werden präsentiert
   - Dikussion/Festlegung, was ausgearbeitet werden soll
@@ -146,7 +146,7 @@ Diese systematische Sammlung bildet das Endergebnis der Anforderungserhebung.
 Neben den Anforderungen an das Basisdokument wurden auch technische Inspirationen bzw. bestehende Tools, die als Inspiration für verschiedene Aspekte des Basisdokuments dienen können, gesammelt. Diese Sammlung ist [hier](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Technische-Inspirationen) hinterlegt.
 
 
-## Erster Prototyp: Papier
+## Erste Prototypen-Sketches: Papier
 
 Basierend auf den Anforderungen und deren Priorisierung ([hier](https://docs.google.com/spreadsheets/d/1PruNY3JfcgsTzTDDnZMD1hpVrrQejNarLHUNMlkKXrI/edit?usp=sharing) hinterlegt) wurde iterativ ein Papierprototyp erstellt.
 
@@ -164,10 +164,32 @@ Dieser Entwurf wurde um eine **Startseite** bzw. **Landing Page** ergänzt:
 
 ![Startseite](https://user-images.githubusercontent.com/40853256/123602465-0d9aa800-d7f9-11eb-917e-97822e38b60b.jpg)
 
+Diese Startseite ist eher der Vollständigkeit geschuldet - tatsächlich soll sich das Basisdokument in die eAkte eingliedern und muss über diese erreichbar sein. Wenn möglich, soll das im weiteren Verlauf der Arbeit berücksichtigt und das Design dementsprechend angepasst werden.
+
+Grundsätzlich scheint es jedoch sinnvoll, dass über eine Art von Aktenverwaltungssystem die verschiedenen Versionen des Basisdokuments und seine Anlagen zugreifbar sind und neue private Versionen erstellt werden können.
+
 Die **private Ansicht** wurde überarbeitet und um zwei Reiter für Lesezeichen und angehängte Dateien ergänzt.
 Weitere geplante Änderungen, die im Gruppengespräch aufkamen, sind rot markiert.
 
 Es sei darauf hingewiesen, dass der Papierprototyp mehrere Aktionen gleichzeitig darstellt (also mehrere Aktionen, die auf Klick oder Hover in verschiedenen Bereichen passieren).
+Die dargestellte "Funktionalität" wird im Folgenden beschrieben.
+
+_Titelleiste._ Titel des Dokuments bildet das Aktenzeichen. Ein Status zeigt die Verbindlichkeit des Dokuments an. An der Version beteiligte Personen sind rechts oben aufgeführt (im Bild: "ich"). Daneben steht der Status der Version (im Bild: "privat"). Ein Dropdown-Menü bietet Optionen wie "Ausloggen", "Mein Profil" und ähnliches.
+
+_Menüleiste._ Eine klassische Menüleiste bietet verschiedene Optionen; bei "Datei" zum Beispiel den Export des Dokuments, bei "Bearbeiten" zum Beispiel undo, bei "Versionierung" die Option eine bestimmte Version des Dokuments anzusehen. Der Button "Anlagen" öffnet eine Ordnerstruktur, in der die Anlagen aufgeführt sind. Eine Suche ermöglicht die Freitextsuche innerhalb der Sachverhaltselemente.
+
+_Sachverhalt._ Die Darstellung des Sachverhalts ist in zwei Spalten gegliedert: links die Klagepartei, rechts die beklagte Partei. Metadaten stehen jeweils auf der obersten Karte der Spalte. Einzelne Sachverhaltselemente (SE) sind ebenfalls auf Karten dargestellt und einer mittigen Nummer zugeordnet. SE können Überschriften und müssen Textkörper haben. Sie haben außerdem immer eine klar zugeordnete Autorenschaft (im Bld z.B. "anne.muster") und ein Datum (über die farbliche Hervorhebung des Datums wird eine Veränderung des SE angezeigt). In der privaten Version sind SE einklappbar. SE können Anlagen und Verlinkungen (im Bild z.B. "#3") enthalten.
+
+_Optionen._ Als Richter:in stehen in der privaten Version des Basisdokuments verschiedene Optionen zur Strukturierung des Sachverhalts zur Verfügung.
+
+1. Bei Hover über eine Nummer kann ein Paar von Sachverhaltselementen per Menü (im Bild bei Nr. 1) als klar, streitig oder mit Fragezeichen markiert werden. Außerdem kann ein Link zur Nummer erzeugt oder eine Anmerkung zur Nummer geschrieben werden.
+2. Bei Klick auf ein Sachverhaltselement kann per Menü (im Bild bei Nr. 2 beklagt) eine Anmerkung, ein Hinweis oder ein Lesezeichen für das SE erzeugt werden.
+3. Beim Markieren von Text innerhalb eines SE können per Menü (im Bild bei Nr. 3 klagt) verschiedene Optionen zur Formatierung von Text genutzt werden.
+
+In der rechten Spalte werden im ersten Reiter die Anmerkungen und Hinweise des:der Richter:in dargestellt. Sie können bearbeitet und gelöscht werden und sind ebenfalls mit Tags für Autorenschaft und Versionierung versehen. [Die Zuordnung der Kommentare zu einem SE oder einem SE-Paar wurde in diesem Sketch noch nicht klar vorgenommen.] Unabhängig von SE können auch "freie" Kommentare erstellt werden.
+Der zweite Reiter enthält die erstellen Lesezeichen (nach Nummer sortiert).
+Der dritte Reiter enthält hochgladene Dateien und die Option zum Hochladen von Dateien.
+Am unteren Rand der rechten Spalte ist ein Menü zur Werkzeugauswahl: hier kann ein Werkzeug fix ausgewählt werden. Markierungen im Text werden dann mit der ausgewählten Formatierung versehen.
 
 ![BD_privat_Anmerkungen](https://user-images.githubusercontent.com/40853256/123603111-d4166c80-d7f9-11eb-9c93-ba4013974d1b.jpg)
 
@@ -175,13 +197,21 @@ Es sei darauf hingewiesen, dass der Papierprototyp mehrere Aktionen gleichzeitig
 
 ![BD_privat_Dateien](https://user-images.githubusercontent.com/40853256/123603363-193a9e80-d7fa-11eb-8ace-d9b1f7e6b23f.jpg)
 
-Dieser Prototyp dient als Grundlage für die Erstellung eines digitalen Prototypen.
-
-_todo_ Auch in der ganzen Gruppe besprochen? Oder nur in der Sprechstunde?
+Dieser Prototyp wurde mit allen am Projekt beteiligten Medieninformatiker:innen besprochen und dient als Grundlage für die Erstellung eines digitalen Prototypen.
+Der Foschungsgruppe wurden die Sketches zur Illustration der Arbeitsweise präsentiert.
 
 
 ## Digitale Umsetzung der Prototypen
 
-Zur Umsetzung des digitalen Prototypen nutzen wir das Online-Tool [figma](https://www.figma.com).
+### Prototyp I: figma
+
+Zur Umsetzung eines ersten digitalen Prototypen nutzen wir das Online-Tool [figma](https://www.figma.com).
 
 Die kostenlose Version ist zeitlich nicht begrenzt und unterstützt ein Teamprojekt. Diese beiden Kriterien waren für uns entscheidend - besonders auch die Möglichkeit zu kollaborativer Zusammenarbeit schien uns sehr wichtig.
+
+* todo: zeigen, erklären
+* todo: Feedback per mural
+
+
+
+### Prototyp II: Axure
