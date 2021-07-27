@@ -209,9 +209,59 @@ Zur Umsetzung eines ersten digitalen Prototypen nutzen wir das Online-Tool [figm
 
 Die kostenlose Version ist zeitlich nicht begrenzt und unterstützt ein Teamprojekt. Diese beiden Kriterien waren für uns entscheidend - besonders auch die Möglichkeit zu kollaborativer Zusammenarbeit schien uns sehr wichtig.
 
-* todo: zeigen, erklären
-* todo: Feedback per mural
+Grundlage für diesen ersten digitalen Prototypen bilden die oben erklärten Sketches.
 
+Der Vollständigkeit halber haben wir die **Startseite** auch in figma umgesetzt - wie eine Einbindung in die eAkte aussehen könnte bzw. wie das Portal für die eAkte aussieht, war zum Zeitpunkt der Erstellung noch unklar.
+
+<img width="1920" alt="bd-start" src="https://user-images.githubusercontent.com/40853256/127159080-947dcc0c-f871-4e04-b0ed-dfdf940c7d12.png" >
+
+
+Neben der privaten Version, die bei den Sketches im Vordergrund stand, haben wir in figma auch eine **öffentliche Version** entworfen.
+Diese enthält keine Optionen zur Strukturierung und im rechten Reiter nur die öffentlichen Hinweise.
+
+<img width="1920" alt="bd-öffentlich" src="https://user-images.githubusercontent.com/40853256/127159458-aecbdd6a-e93f-4a58-94f0-fa88a4078e9d.png">
+
+
+Weiterhin im Fokus steht jedoch die **private Version** (hier eine private Version, die "ich" und "katrin.richter" teilen). Die folgenden drei Bilder enthalten Ansichten der drei Reiter (Anmerkungen, Lesezeichen, Dateien) im richterlichen Bereich.
+In allen Bildern ist Nr. 2 als streitig markiert und ein Sachverhaltselement mit Lesezeichen markiert. Eine Verlinkung und ein Anhang ist dargestellt. Ebenso enthalten nicht alle SE eine Überschrift und ein SE ist mit einem längeren Textabschnitt versehen.
+
+![bd-privat](https://user-images.githubusercontent.com/40853256/127160443-87ab180f-eb70-42b5-b562-afc1a99175ca.png)
+
+<img width="1920" alt="bd-privat-lesezeichen" src="https://user-images.githubusercontent.com/40853256/127160499-97e70c1e-356c-4a9c-9933-97b22c2c6e8c.png">
+
+<img width="1920" alt="bd-privat-dateien" src="https://user-images.githubusercontent.com/40853256/127160562-e8867180-8784-4c79-85bc-41a894d5209c.png">
+
+
+Das folgende Bild enthält verschiedene weitere Elemente: Nr. 3 ist als "klar" und Nr. 4 als "unklar" ("?") markiert. Bei Nr. 3 ist ein engeklapptes SE dargestellt.
+
+<img width="1920" alt="bd-privat_eingekl_arg" src="https://user-images.githubusercontent.com/40853256/127161630-910950a3-e3be-4117-a58f-01a6188096b9.png">
+
+
+Im folgenden Bild ist zu sehen, was bei Hover auf Nr. 1 geschieht: die zugehörigen SE werden hervorgehoben, ebenso die zugehörige Anmerkung. Ein Menü zu Auswahl von Aktionen erscheint unter Nr. 1.
+
+<img width="1920" alt="bd-privat-hoverd" src="https://user-images.githubusercontent.com/40853256/127161281-5d5bc662-bfe7-48cc-a2fc-b7fc0d24e000.png">
+
+
+Die Optionen eines einzelnen SE sind im nächsten Bild dargestellt: ein Menü zur Erstellung von Anmerkung, Hinweis oder Lesezeichen und ein markierter Text mit Menü für Formatierungsoptionen.
+
+![karte_markierung](https://user-images.githubusercontent.com/40853256/127161917-5fcef558-2757-46a8-b960-e396cae618a7.jpg)
+
+
+Der figma-Prototy kann [hier](https://www.figma.com/proto/Yp2Cyo5CVLpqlLbJeYIv6C/Basisdokument?node-id=33%3A17&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=33%3A17&show-proto-sidebar=1) angeschaut und ausprobiert werden. Teilweise wurden Funktionen interaktiv umgesetzt, sodass bestimmte Elemente geklickt oder gehovered werden können.
+
+Die Umsetzung von Interaktivität, die für einen Prototypen essentiell ist, gestaltet sich in figma leider sehr schwierig. Zum einen kann pro Element nur eine Aktion ausgeführt werden (also z.B. entweder Klick oder Hover), zum anderen muss für jede Interaktion ein neuer Frame oder ein neues Layer den veränderten Zustand der Anwendung abbilden. 
+Diese beiden Punkte werden bei komplexeren Interaktionen schnell zu konkreten Problemen - schon der simple Prototyp mit wenigen Aktionen enthält ca. 15 Frames und Layers.
+
+Um weitere Interaktionen umsetzen zu können, haben wir beschlossen für die weitere Arbeit zu [Axure](https://www.axure.com/) zu wechseln.
+
+#### Feedback zum Prototypen
+
+Zum figma-Prototypen wurde aber auch Feedback des gesamten Gruppe eingeholt.
+Im Rahmen eines Meileinstein-Treffens wurde der Prototypen allen beteiligten Medieninformatiker:innen und Rechtswissenschaftler:innen vorgestellt.
+Da der Rahmen nur bedingt Möglichkeit für persönliches Feedback bot, wurde erneut mural genutzt. Auf einem [mural-Board](https://app.mural.co/t/trio9914/m/trio9914/1626439943601/a79b0186b8cdc317e2eb77954ae95326c653f9cc?sender=victoriaboehm6207) wurden die einzelnen Screenshots des Prototypen hinterlegt und einzelne Elemente erklärt.
+Alle Beteiligten konnten dort über eigene Kärtchen Feedback hinterlassen.
+
+_todo: Auswertung Feedback._
 
 
 ### Prototyp II: Axure
