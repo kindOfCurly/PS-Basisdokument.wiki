@@ -266,7 +266,7 @@ _todo: Auswertung Feedback._
 
 ### Prototyp II: Axure
 
-#### Sketching-Workshops
+#### Sketching-Workshop
 
 Vor der weiteren Ausarbeitung des Prototypen über [Axure](https://www.axure.com/), wurde ein Sketching-Workshop mit den zuständigen Gruppen für die Richter- und Anwaltsperspektive durchgeführt.
 
