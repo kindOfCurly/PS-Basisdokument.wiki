@@ -275,4 +275,4 @@ Die konkreten Problemstellungen bezogen sich dabei auf Design- und Funktionalit�
 Die Präsentation der Ergebnisse erfolgte erneut über Mural. Die entstandenen Sketches sind über folgende links einsehbar.
 
 * [Gruppe 1](https://app.mural.co/t/trio9914/m/trio9914/1628068312631/a777fbb31640e5d808f861201c264a95f9e33d8a?sender=u543150d0b32f323323319876)
-* [Gruppe 2](https://app.mural.co/t/trio9914/m/trio9914/1627893209946/136927b510e0170ad4e2effd5a331154e12d5cd3?sender=u543150d0b32f323323319876
+* [Gruppe 2](https://app.mural.co/t/trio9914/m/trio9914/1627893209946/136927b510e0170ad4e2effd5a331154e12d5cd3?sender=u543150d0b32f323323319876)
