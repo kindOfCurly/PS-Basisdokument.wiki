@@ -270,11 +270,14 @@ _todo: Auswertung Feedback._
 
 Vor der weiteren Ausarbeitung des Prototypen über [Axure](https://www.axure.com/), wurde ein Sketching-Workshop mit den zuständigen Gruppen für die Richter- und Anwaltsperspektive durchgeführt.
 
-Im Workshop sollten für jede Gruppe zwei konkrete Probleme aufarbeitet werden. Für diese wurden in Form von prototypischen Screens / Funktionalitäten Lösungen erarbeitet. Dabei wurden sowohl händische Sketches, als auch digitale (u. A. über das zuvor verwendete Tool Figma) erstellt. Nach einem iterativen Durchlauf von zwei Runden wurden die Ergebnisse jeweils am Ende der anderen Gruppe präsentiert.
+Im Workshop sollten für jede Gruppe zwei konkrete Probleme aufarbeitet werden. Für diese wurden in Form von prototypischen Screens / Funktionalitäten Lösungen erarbeitet. Dabei wurden sowohl händische Sketches, als auch digitale (u. A. über das zuvor verwendete Tool Figma) erstellt. Nach einem iterativen Durchlauf von zwei Runden waren am Ende jeweils Präsentationen der Ergebnisse für die andere Gruppe vorgesehen.
+
 Die konkreten Problemstellungen bezogen sich dabei auf Design- und Funktionalitätsfragen, die sich aus [neuen Anforderungen](#Feedback-zum-Prototypen) und Erkenntnissen zur Gestaltung des Basisdokuments ergeben haben. So wurde beispielsweise eine mögliche reduzierte Ansicht des Basisdokuments, basierend auf den verwendeten Relationstabellen der Richter bei der Erarbeitung von Fällen, gestaltet und diskutiert.
 Die Präsentation der Ergebnisse erfolgte erneut über Mural. Die entstandenen Sketches sind über folgende links einsehbar.
 
 * [Gruppe 1](https://app.mural.co/t/trio9914/m/trio9914/1628068312631/a777fbb31640e5d808f861201c264a95f9e33d8a?sender=u543150d0b32f323323319876)
 * [Gruppe 2](https://app.mural.co/t/trio9914/m/trio9914/1627893209946/136927b510e0170ad4e2effd5a331154e12d5cd3?sender=u543150d0b32f323323319876)
+
+
 
 #### nächste Schritte
