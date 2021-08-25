@@ -1,0 +1,22 @@
+Die folgende Liste bildet eine unstrukturierte Sammlung des Feedbacks zum figma-Prototypen, erarbeitet anhand [dieser Präsentation](https://drive.google.com/file/d/1lwilmau4ljM7GevZakCMxCVVxIdVKjV6/view?usp=sharing).
+
+- Feld für Anträge nötig (vgl. Metadaten)
+- Sachverhaltselement soll auch Beweismittel enthalten ("Überschrift" <fakultativ>, Text <zwingend>, Beweismittel <fakultativ>)
+  - evtl. auch als eigene Karte angehängt
+  - Checkboxen zum Abhaken der Beweismittel
+  - Verlinkungen zu entsprechenden Protokollen
+- Filtern nach Beweismitteln und Erstellung einer Beweismittelliste
+  - Idee: Beweismittelliste rechts in einem Reiter oder "Beweismittel"-Button neben "Anlagen"-Button
+- komplette SE-Karte einfärben
+- prägnantere Markierung für wichtige Aspekte (streitig, unstreitig, ...)
+- Naming: Klagepartei und Beklagtenpartei
+- Naming: "Hinweise (§ 139 ZPO)" in der öffentlichen Version
+- Naming: "Notizen" statt "Anmerkungen" (?)
+- Hinweise in privater Version klarer als solche kennzeichen bzw. von Anmerkungen unterscheiden
+- Naming: “Laufende Verfahren” und “Erledigte Verfahren”
+- Naming: offiziell vs. intern
+- Farbe gelb für "unklar"/"?"
+- Startseite: Schlagworte in der Form "Mayer, K. ./. Autohaus Müller wg. Kaufvertrag"
+- Erstellung einer reduzierteren Ansicht über Filter sinnvoll
+  -  Bearbeiten von Text innerhalb von Sachverhaltselementen nicht nötig
+  - Löschen einzelne SE nicht nötig (passiert über Filter)
