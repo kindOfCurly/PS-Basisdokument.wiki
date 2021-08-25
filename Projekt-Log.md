@@ -261,22 +261,30 @@ Im Rahmen eines Meileinstein-Treffens wurde der Prototypen allen beteiligten Med
 Da der Rahmen nur bedingt Möglichkeit für persönliches Feedback bot, wurde erneut mural genutzt. Auf einem [mural-Board](https://app.mural.co/t/trio9914/m/trio9914/1626439943601/a79b0186b8cdc317e2eb77954ae95326c653f9cc?sender=victoriaboehm6207) wurden die einzelnen Screenshots des Prototypen hinterlegt und einzelne Elemente erklärt.
 Alle Beteiligten konnten dort über eigene Kärtchen Feedback hinterlassen.
 
-_todo: Auswertung Feedback._
+Außerdem wurde den beteiligten Richter:innen eine annotierte Version des Prototypen zur Verfügung gestellt ([hier](https://drive.google.com/file/d/1lwilmau4ljM7GevZakCMxCVVxIdVKjV6/view?usp=sharing) hinterlegt).
+Mit zweien der Richter haben wir diese annotierte Version in Einzelinterviews besprochen, um detaillierteres Feedback zu erhalten und weitere Probleme aufzudecken.
 
+Das gesammelte Feedback ist [hier](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Feedback-zum-figma-Prototypen) hinterlegt.
 
-### Prototyp II: Axure
+Da im zeitlichen Rahmen des Praxisseminars nur noch eine weitere Iteration des Prototypen möglich ist, bildet dieses Feedback den letzten Input für unsere Anforderungserhebung.
+An dieser Stelle soll deswegen erneut auf die strukturierten Anforderungssammlung in Form von _user stories_ hingewiesen werden, die ebenfalls im wiki hinterlegt ist ([hier](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Anforderungssammlung-in-User-Stories)).
 
 #### Sketching-Workshop
 
-Vor der weiteren Ausarbeitung des Prototypen über [Axure](https://www.axure.com/), wurde ein Sketching-Workshop mit den zuständigen Gruppen für die Richter- und Anwaltsperspektive durchgeführt.
+Vor der weiteren Ausarbeitung des Prototypen mit [Axure](https://www.axure.com/) wurde von Victoria Böhm ein Sketching-Workshop mit den zuständigen Gruppen für die Richter- und Anwaltsperspektive durchgeführt.
 
-Im Workshop sollten für jede Gruppe zwei konkrete Probleme aufarbeitet werden. Für diese wurden in Form von prototypischen Screens / Funktionalitäten Lösungen erarbeitet. Dabei wurden sowohl händische Sketches, als auch digitale (u. A. über das zuvor verwendete Tool Figma) erstellt. Nach einem iterativen Durchlauf von zwei Runden waren am Ende jeweils Präsentationen der Ergebnisse für die andere Gruppe vorgesehen. Bevor der Prozess für die nächste Aufgabe wiederholt wurde, fand ein gemeinsamer Austausch über die entstanden Sketches statt.
+Im Workshop sollten für jede Gruppe zwei konkrete Probleme aufarbeitet werden. Für diese wurden in Form von prototypischen Screens bzw. Funktionalitäten Lösungen erarbeitet. Dabei wurden sowohl händische Sketches, als auch digitale (u. A. über das zuvor verwendete Tool Figma) erstellt. Nach einem iterativen Durchlauf von zwei Runden waren am Ende jeweils Präsentationen der Ergebnisse für die andere Gruppe vorgesehen. Bevor der Prozess für die nächste Aufgabe wiederholt wurde, fand ein gemeinsamer Austausch über die entstanden Sketches statt.
 
-Die konkreten Problemstellungen bezogen sich dabei auf Design- und Funktionalitätsfragen, die sich aus [neuen Anforderungen](#Feedback-zum-Prototypen) und Erkenntnissen zur Gestaltung des Basisdokuments ergeben haben. So wurde beispielsweise eine mögliche reduzierte Ansicht des Basisdokuments, basierend auf den verwendeten Relationstabellen der Richter bei der Erarbeitung von Fällen, gestaltet und diskutiert.
+Die konkreten Problemstellungen bezogen sich dabei auf Design- und Funktionalitätsfragen, die sich aus [neuen Anforderungen](#Feedback-zum-Prototypen) und Erkenntnissen zur Gestaltung des Basisdokuments ergeben haben. So wurde beispielsweise eine mögliche reduzierte Ansicht des Basisdokuments, basierend auf den verwendeten Relationstabellen der Richter:innen bei der Erarbeitung von Fällen, gestaltet und diskutiert.
 Die Präsentation der Ergebnisse erfolgte erneut über Mural. Die entstandenen Sketches sind über folgende links einsehbar.
 
 * [Gruppe 1](https://app.mural.co/t/trio9914/m/trio9914/1628068312631/a777fbb31640e5d808f861201c264a95f9e33d8a?sender=u543150d0b32f323323319876)
 * [Gruppe 2](https://app.mural.co/t/trio9914/m/trio9914/1627893209946/136927b510e0170ad4e2effd5a331154e12d5cd3?sender=u543150d0b32f323323319876)
+
+
+### Prototyp II: Axure
+
+
 
 
 
