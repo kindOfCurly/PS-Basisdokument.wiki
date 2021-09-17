@@ -333,6 +333,7 @@ _todo: ergänzen und ausformulieren_
   - teils schwierig in so großer Gruppe effektiv zu arbeiten (z.B. Feedback zu Details zu bekommen)
   - teils schwierig Absprachen mit schwer beschäftigen Menschen zu treffen - obwohl sich alle so wahnsinnig reinhängen
   - Verzögerung: Wechsel zu Axure (hat sich aber gelohnt)
+  - Limitierungen bei Prototyping Software
 - Hilfsmittel dokumentieren
   - ausreichen im Fließtext passiert (findet Marie)
 - Kommunikationsmittel dokumentieren
