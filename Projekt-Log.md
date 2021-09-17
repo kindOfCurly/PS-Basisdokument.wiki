@@ -334,8 +334,8 @@ _todo: ergänzen und ausformulieren_
   - teils schwierig Absprachen mit schwer beschäftigen Menschen zu treffen - obwohl sich alle so wahnsinnig reinhängen
   - Verzögerung: Wechsel zu Axure (hat sich aber gelohnt)
   - Limitierungen bei Prototyping Software
-- Hilfsmittel dokumentieren
-  - ausreichen im Fließtext passiert (findet Marie)
+
+
 - Kommunikationsmittel dokumentieren
   - Discord, sowohl asynchron im Chat als auch synchron in teils wöchentlichen Treffen und kurzen Absprachen bei Bedarf
 - kurzes Fazit zum verwendeten Dokumentationstool
