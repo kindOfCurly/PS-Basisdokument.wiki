@@ -284,8 +284,60 @@ Die Präsentation der Ergebnisse erfolgte erneut über Mural. Die entstandenen S
 
 ### Prototyp II: Axure
 
+Die angesprochenenen Änderungen und neuen Ansätze wurden in einer letzten Iteration des Prototypen in [Axure](https://www.axure.com/) umgesetzt.
+
+Um den Prototypen mit sinnvollen Daten zu befüllen, haben wir in Zusammenarbeit mit Mitarbeitern des Lehrstuhls Prof. Althammer ein (recht simples) Beispielverfahren aufgearbeitet, das von einem beteiligten Richter zu Verfügung gestellt wurde.
+Anhand dieses Beispielverfahrens wird die Gegenüberstellung einzelner Sachverhaltselemente im Parteivortrag deutlich.
+Das Beispielverfahren ist recht simpel und wenig umfangreich. Deswegen bildet es die Realität der Rechtsprechung wohl nicht perfekt ab, bietet unserer Meinung aber eine gute und ausreichende Grundlage, um mithilfe des Prototypen ein Verständnis des digitalen Basisdokuments zu bekommen.
+
+**Startseite**
+
+Die Startseite konnte mithilfe einer Schulungsunterlage zum "elektronischen Integrationsportal" (eIP) vom IT-Servicezentrum der bayerischen Justiz neu gestaltet werden. Die Schulungsunterlage beschreibt eIP folgendermaßen:
+
+> Das elektronische Integrationsportal (eIP) vereint die elektronische Akte, den elektronischen Rechtsverkehr, Fachverfahren und Textsystem in einer einheitlichen Benutzeroberfläche. eIP ermöglicht  so  das  ergonomische  Zusammenspiel  der  einzelnen  Komponenten sowie eine elektronische Akten- und Vorgangsbearbeitung und bietet darüber hinaus die Integration von Webdiensten, MS-Office Anwendungen und einem Strukturierungswerkzeug.
+
+Da das digitale Basisdokument in die eAkte eingegliedert sein soll, wurde das auf der Startseite entsprechend umgesetzt.
+
+Zusätzlich zu Buttons zum Wechsel zur offiziellen oder internen Version, zu Anlagen und Beweismittelliste enthält die Vorschau des Basisdokuments die Überblicksdaten zum Verfahren und die Option eine neue interne Version zu erstellen.
+
+![eIP_Startseite](https://user-images.githubusercontent.com/40853256/133754671-f28fc2f5-c6b8-47b5-acbc-395a3e12377e.jpg)
+
+**Offizielle Version**
+
+_todo: Screenshot einfügen_
+
+**Interne Version**
+
+_todo: Screenshots, Link zum Screencast (?)_
+
+**Der Axure-Prototyp ist über [diesen Link](https://9vjhn1.axshare.com/#id=bs91gg) erreichbar.**
+
+## "Imagefilm" zum Basisdokument
+
+Neben unserer Arbeit als Medieninformatiker:innen im Forschungsvorhaben wurde die Idee des Basisdokuments von den Jurist:innen auf verschiedenen Tagungen und in Diskussionsrunden vorgestellt.
+
+Zur weiteren Präsentation des Projekts ist ein Imagefilm geplant, der die Idee und die entstandenen Lösungsansätze bzw. die Prototypen vorstellt.
+
+Unser Beitrag zu diesem Film wurde mit Victoria Böhm in einem Workshop zum Erstellen von annotierten Storyboards geplant.
+Das entsprechende mural-Board mit den erarbeiteten Ergebnissen ist [hier](https://app.mural.co/t/trio9914/m/trio9914/1631524006556/24a04cd69806328f860c779c658fb141e34ce56b?sender=victoriaboehm6207) zu finden.
+Wie dem mural zu entnehmen ist, wird unser Prototyp genutzt, um die Möglichkeiten des Basisdokuments für Richter:innen zu demonstrieren.
+
+_todo: Screencast verlinken?_
 
 
+## Fazit: Arbeit am Projekt
 
+_todo: ergänzen und ausformulieren_
 
-#### Nächste Schritte
+- Schwierigkeiten und Verzögerungen dokumentieren
+  - teils schwierig in so großer Gruppe effektiv zu arbeiten (z.B. Feedback zu Details zu bekommen)
+  - teils schwierig Absprachen mit schwer beschäftigen Menschen zu treffen - obwohl sich alle so wahnsinnig reinhängen
+  - Verzögerung: Wechsel zu Axure (hat sich aber gelohnt)
+- Hilfsmittel dokumentieren
+  - ausreichen im Fließtext passiert (findet Marie)
+- Kommunikationsmittel dokumentieren
+  - Discord, sowohl asynchron im Chat als auch synchron in teils wöchentlichen Treffen und kurzen Absprachen bei Bedarf
+- kurzes Fazit zum verwendeten Dokumentationstool
+  - wiki in github funktioniert gut für alle textbasierten Informationen
+  - Styling per markdown im Schreibfluss ist komfortabel
+  - zur Abgabe push ins wiki -> alles an einem Platz
