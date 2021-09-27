@@ -304,13 +304,19 @@ Zusätzlich zu Buttons zum Wechsel zur offiziellen oder internen Version, zu Anl
 
 **Offizielle Version**
 
-_todo: Screenshot einfügen_
+![Ax_offiziell](https://user-images.githubusercontent.com/40853256/134893799-188f2e37-e65f-45f2-920b-091efbe7dfbb.jpg)
 
 **Interne Version**
 
-_todo: Screenshots, Link zum Screencast (?)_
+![Ax_intern](https://user-images.githubusercontent.com/40853256/134893992-bc6fe9ec-eb47-4050-a59c-39c1b77da9d2.jpg)
+
+![Ax_Filter](https://user-images.githubusercontent.com/40853256/134893911-b3c82959-2470-4c5f-93a0-bd098a356b9e.jpg)
+
 
 **Der Axure-Prototyp ist über [diesen Link](https://9vjhn1.axshare.com/#id=bs91gg) erreichbar.**
+
+Dort kann auch durch das Dokument gescrollt und geklickt werden.
+Mögliche Interaktionen sind in [diesem Screencast](https://drive.google.com/file/d/1M8WcdjW5IXuf0pgPnpoLaFBqXv4Ae4GN/view?usp=sharing) zu sehen.
 
 ## "Imagefilm" zum Basisdokument
 
@@ -322,7 +328,7 @@ Unser Beitrag zu diesem Film wurde mit Victoria Böhm in einem Workshop zum Erst
 Das entsprechende mural-Board mit den erarbeiteten Ergebnissen ist [hier](https://app.mural.co/t/trio9914/m/trio9914/1631524006556/24a04cd69806328f860c779c658fb141e34ce56b?sender=victoriaboehm6207) zu finden.
 Wie dem mural zu entnehmen ist, wird unser Prototyp genutzt, um die Möglichkeiten des Basisdokuments für Richter:innen zu demonstrieren.
 
-_todo: Screencast verlinken?_
+Der oben verlinkte Screencast diente auch zur Planung des Films bzw. zur Darstellung der möglichen Interaktionen.
 
 
 ## Fazit: Arbeit am Projekt
