@@ -1,4 +1,6 @@
-_Kurs: Praxisseminar (Medieninformatik M.Sc.) im Sommersemester 2021_ --- _Kursleitung: Prof. Dr. Christian Wolff, M.Sc. Jakob Fehle_
+_Kurs: MEI-M 26.1 Projektseminar (P-(D-)36633a Praxisseminar) im M.Sc. Medieninformatik, Sommersemester 2021_
+
+_Kursleitung: Prof. Dr. Christian Wolff, M.Sc. Jakob Fehle_
 
 _Projektteam: Sebastian Hahn, Isabell Röhr, Marie Sautmann_
 
@@ -84,7 +86,7 @@ In github können einzelne Aufgaben nicht mit einer Frist versehen werden. Die z
 
 ## Anforderungserhebung
 
-Zur Erhebung der Anforderungen wurden (wie im Meilensteinplan ersichtlich) verschiedene Quellen und Methoden genutzt.
+Zur Erhebung der Anforderungen wurden (wie im Meilensteinplan ersichtlich) verschiedene Quellen und Methoden genutzt, die im Folgenden vorgestellt werden.
 
 ### Anforderungen aus verfügbarer Literatur
 
@@ -256,9 +258,10 @@ Um weitere Interaktionen umsetzen zu können, haben wir beschlossen für die wei
 
 #### Feedback zum Prototypen
 
-Zum figma-Prototypen wurde aber auch Feedback des gesamten Gruppe eingeholt.
+Zum figma-Prototypen wurde aber auch Feedback der gesamten Gruppe eingeholt.
 Im Rahmen eines Meileinstein-Treffens wurde der Prototypen allen beteiligten Medieninformatiker:innen und Rechtswissenschaftler:innen vorgestellt.
-Da der Rahmen nur bedingt Möglichkeit für persönliches Feedback bot, wurde erneut mural genutzt. Auf einem [mural-Board](https://app.mural.co/t/trio9914/m/trio9914/1626439943601/a79b0186b8cdc317e2eb77954ae95326c653f9cc?sender=victoriaboehm6207) wurden die einzelnen Screenshots des Prototypen hinterlegt und einzelne Elemente erklärt.
+Da der Rahmen nur bedingt Möglichkeit für persönliches Feedback bot, wurde erneut mural genutzt.
+Auf einem [mural-Board](https://app.mural.co/t/trio9914/m/trio9914/1626439943601/a79b0186b8cdc317e2eb77954ae95326c653f9cc?sender=victoriaboehm6207) wurden die einzelnen Screenshots des Prototypen hinterlegt und einzelne Elemente erklärt.
 Alle Beteiligten konnten dort über eigene Kärtchen Feedback hinterlassen.
 
 Außerdem wurde den beteiligten Richter:innen eine annotierte Version des Prototypen zur Verfügung gestellt ([hier](https://drive.google.com/file/d/1lwilmau4ljM7GevZakCMxCVVxIdVKjV6/view?usp=sharing) hinterlegt).
@@ -273,7 +276,9 @@ An dieser Stelle soll deswegen erneut auf die strukturierten Anforderungssammlun
 
 Vor der weiteren Ausarbeitung des Prototypen mit [Axure](https://www.axure.com/) wurde von Victoria Böhm ein Sketching-Workshop mit den zuständigen Gruppen für die Richter- und Anwaltsperspektive durchgeführt.
 
-Im Workshop sollten für jede Gruppe zwei konkrete Probleme aufarbeitet werden. Für diese wurden in Form von prototypischen Screens bzw. Funktionalitäten Lösungen erarbeitet. Dabei wurden sowohl händische Sketches, als auch digitale (u. A. über das zuvor verwendete Tool Figma) erstellt. Nach einem iterativen Durchlauf von zwei Runden waren am Ende jeweils Präsentationen der Ergebnisse für die andere Gruppe vorgesehen. Bevor der Prozess für die nächste Aufgabe wiederholt wurde, fand ein gemeinsamer Austausch über die entstanden Sketches statt.
+Im Workshop sollten für jede Gruppe zwei konkrete Probleme aufgearbeitet werden.
+Für diese wurden in Form von prototypischen Screens bzw. Funktionalitäten Lösungen erarbeitet. Dabei wurden sowohl händische Sketches, als auch digitale (u. A. über das zuvor verwendete Tool figma) erstellt.
+Nach einem iterativen Durchlauf von zwei Runden waren am Ende jeweils Präsentationen der Ergebnisse für die andere Gruppe vorgesehen. Bevor der Prozess für die nächste Aufgabe wiederholt wurde, fand ein gemeinsamer Austausch über die entstanden Sketches statt.
 
 Die konkreten Problemstellungen bezogen sich dabei auf Design- und Funktionalitätsfragen, die sich aus [neuen Anforderungen](#Feedback-zum-Prototypen) und Erkenntnissen zur Gestaltung des Basisdokuments ergeben haben. So wurde beispielsweise eine mögliche reduzierte Ansicht des Basisdokuments, basierend auf den verwendeten Relationstabellen der Richter:innen bei der Erarbeitung von Fällen, gestaltet und diskutiert.
 Die Präsentation der Ergebnisse erfolgte erneut über Mural. Die entstandenen Sketches sind über folgende links einsehbar.
@@ -288,7 +293,8 @@ Die angesprochenenen Änderungen und neuen Ansätze wurden in einer letzten Iter
 
 Um den Prototypen mit sinnvollen Daten zu befüllen, haben wir in Zusammenarbeit mit Mitarbeitern des Lehrstuhls Prof. Althammer ein (recht simples) Beispielverfahren aufgearbeitet, das von einem beteiligten Richter zu Verfügung gestellt wurde.
 Anhand dieses Beispielverfahrens wird die Gegenüberstellung einzelner Sachverhaltselemente im Parteivortrag deutlich.
-Das Beispielverfahren ist recht simpel und wenig umfangreich. Deswegen bildet es die Realität der Rechtsprechung wohl nicht perfekt ab, bietet unserer Meinung aber eine gute und ausreichende Grundlage, um mithilfe des Prototypen ein Verständnis des digitalen Basisdokuments zu bekommen.
+Das Beispielverfahren ist recht simpel und wenig umfangreich.
+Deswegen bildet es die Realität der Rechtsprechung wohl nicht perfekt ab, bietet unserer Meinung aber eine gute und ausreichende Grundlage, um mithilfe des Prototypen ein Verständnis des digitalen Basisdokuments zu bekommen.
 
 **Startseite**
 
@@ -304,11 +310,39 @@ Zusätzlich zu Buttons zum Wechsel zur offiziellen oder internen Version, zu Anl
 
 **Offizielle Version**
 
+Hier im Screenshot ist der Anfang des Parteivortrags zu sehen.
+Die rechte Spalte enthält einen beispielhaften Hinweis.
+Außer diesem Hinweis sind alle Inhalte dem aufgearbeiteten Beispielverfahren entnommen und stellen sinnvolle Daten dar.
+
 ![Ax_offiziell](https://user-images.githubusercontent.com/40853256/134893799-188f2e37-e65f-45f2-920b-091efbe7dfbb.jpg)
 
 **Interne Version**
 
+Anhand der internen Version sollen erneut die zentralen Elemente und geplanten Funktionen vorgestellt werden (die folgende Beschreibung ist der ersten Beschreibung des Prototypen weiter oben sehr ähnlich, schien uns an dieser Stelle aber erneut sinnvoll).
+
+_Titelleiste._ Titel des Dokuments bildet das Aktenzeichen. Ein Status zeigt die Verbindlichkeit des Dokuments an. An der Version beteiligte Personen sind rechts oben aufgeführt (im Bild: "ich, katrin.richter"). Daneben steht der Status der Version (im Bild: "intern"). Ein Dropdown-Menü soll Optionen wie "Ausloggen", "Mein Profil" und ähnliches bieten.
+
+_Menüleiste._ Eine klassische Menüleiste bietet verschiedene Optionen; im Screencast (unten verlinkt) sind die einzelnen Menüs zu sehen. Eine Suche ermöglicht die Freitextsuche innerhalb der Sachverhaltselemente.
+
+_Sachverhalt._ Die Darstellung des Sachverhalts ist in zwei Spalten gegliedert: links die Klagepartei, rechts die Beklagtenartei. Allgemeine Informationen zum Verfahren stehen jeweils auf den obersten Karten der Spalte. Einzelne Sachverhaltselemente (SE) sind ebenfalls auf Karten dargestellt und einer mittigen Nummer zugeordnet. SE können Überschriften und müssen Textkörper haben. Sie haben außerdem immer eine klar zugeordnete Autorenschaft (im Bild z.B. "Kurt Huber") und ein Datum. Über die farbliche Hervorhebung des Datums wird eine Veränderung des SE angezeigt (in unserer Vorstellung öffnet sich bei Klick auf ein farbiges Datum ein PopUp, das die Historie des SE darstellt). In der internen Version sind SE einklappbar. SE können Beweismittel, Anlagen und Verlinkungen enthalten.
+
+_Optionen._ Als Richter:in stehen in der privaten Version des Basisdokuments verschiedene Optionen zur Strukturierung des Sachverhalts zur Verfügung.
+
+1. Bei Klick auf eine Nummer kann ein Paar von Sachverhaltselementen per Menü als klar, streitig oder mit Fragezeichen markiert werden. Außerdem kann ein Link zur Nummer erzeugt oder eine Anmerkung zur Nummer geschrieben werden.
+2. Bei Klick auf ein Sachverhaltselement kann per Menü eine Anmerkung, ein Hinweis oder ein Lesezeichen für das SE erzeugt werden.
+3. Beim Markieren von Text innerhalb eines SE können per Menü verschiedene Optionen zur Formatierung von Text genutzt werden (diese Option ist in Axure leider nicht umsetzbar, soll der Vollständigkeit halber aber hier erwähnt sein).
+
+In der rechten Spalte werden im ersten Reiter die Anmerkungen und Hinweise des:der Richter:in dargestellt. Sie können bearbeitet und gelöscht werden und sind ebenfalls mit Tags für Autorenschaft und Versionierung versehen. Unabhängig von SE können auch "freie" Kommentare erstellt werden (per Plus-Button).
+Der zweite Reiter enthält die erstellen Lesezeichen (nach Nummer sortiert).
+Der dritte Reiter enthält hochgeladene, eigene Dateien und die Option zum Hochladen von Dateien.
+Am unteren Rand der rechten Spalte ist ein Menü zur Werkzeugauswahl: hier kann ein Werkzeug fix ausgewählt werden. Markierungen im Text werden dann mit der ausgewählten Formatierung versehen (auch hier: diese Option ist in Axure leider nicht umsetzbar, soll der Vollständigkeit halber aber hier erwähnt sein).
+
 ![Ax_intern](https://user-images.githubusercontent.com/40853256/134893992-bc6fe9ec-eb47-4050-a59c-39c1b77da9d2.jpg)
+
+Aus dem Gespräch mit den Richter:innen zum figma-Prototyp hat sich der Wunsch ergeben, die SE nach bestimmten Arten von Markierungen filtern zu können.
+Vorstellbar sind Filterungen nach streitigen oder unstreitigen Punkten oder nach vorgenommenen Markierungen.
+Im Prototypen haben wir daher die einzelnen streitigen Punkte mit einer gelben Markierung zu sehen (im oberen Bild zu sehen).
+Der nächste Screenshot enthält eine nach diesen gelben Markierungen gefilterte Ansicht (erreichbar über den Menüpunkt "Ansicht" > "Gelbe Markierungen").
 
 ![Ax_Filter](https://user-images.githubusercontent.com/40853256/134893911-b3c82959-2470-4c5f-93a0-bd098a356b9e.jpg)
 
@@ -333,18 +367,24 @@ Der oben verlinkte Screencast diente auch zur Planung des Films bzw. zur Darstel
 
 ## Fazit: Arbeit am Projekt
 
-_todo: ergänzen und ausformulieren_
+**Schwierigkeiten und Verzögerungen**
 
-- Schwierigkeiten und Verzögerungen dokumentieren
-  - teils schwierig in so großer Gruppe effektiv zu arbeiten (z.B. Feedback zu Details zu bekommen)
-  - teils schwierig Absprachen mit schwer beschäftigen Menschen zu treffen - obwohl sich alle so wahnsinnig reinhängen
-  - Verzögerung: Wechsel zu Axure (hat sich aber gelohnt)
-  - Limitierungen bei Prototyping Software
+Eine typische Schwierigkeit, die teils zu Verzögerungen geführt hat, ist die effektive Zusammenarbeit in großen Gruppen.
+Die Treffen mit allen am Forschungsvorhaben beteiligten Personen waren zum Austausch und zur Planung des Vorgehens sehr wichtig, für detaillierte Rückmeldung zu unserer Arbeit aber oft ungeeignet.
+Dank des großen Engagement der beteiligten Richter:innen waren aber mehrfach Gespräch zu Anforderungen und Entwürfen möglich, sodass zu allen wichtigen Punkten Feedback eingeholt werden konnte.
 
+Neben Verzögerungen durch Termine ergab sich die größte Verzögerung durch unseren Wechsel der Prototyping-Software von figma zu Axure.
+Dieser Wechsel hat sich aus unserer Sicht aber gelohnt, weil im Axure-Prototypen einige Interaktionen umsetzbar waren, die in figma enormen Aufwand bedeutet hätten.
+Einige Limitierungen enthält Axure aber leider doch, sodass nicht alle geplanten Interaktionen umgesetzt sind (z.B. kann in Axure nicht auf das Markieren von Text reagiert werden).
 
-- Kommunikationsmittel dokumentieren
-  - Discord, sowohl asynchron im Chat als auch synchron in teils wöchentlichen Treffen und kurzen Absprachen bei Bedarf
-- kurzes Fazit zum verwendeten Dokumentationstool
-  - wiki in github funktioniert gut für alle textbasierten Informationen
-  - Styling per markdown im Schreibfluss ist komfortabel
-  - zur Abgabe push ins wiki -> alles an einem Platz
+**Arbeit im Team**
+
+Zur Kommunikation im Projektteam haben wir einen Chat in Discord genutzt. Kommuniziert haben wir darüber sowohl asynchron im Chat, als auch synchron in teils wöchentlichen Treffen und kurzen Absprachen bei Bedarf.
+Die zeitweise sehr regelmäßigen Sprechstunden haben wir als sehr positiv empfunden, bspw. um unkompliziert Absprachen zum weiteren Vorgehen zu treffen.
+
+Github als verwendetes Dokumentationstool hat für uns sehr gut funktioniert.
+Hier im wiki lassen sich alle textbasierten Informationen (mit Bildern) strukturiert auf verschiedenen Seiten sammeln.
+Das Styling per markdown im Schreibfluss ist kurz gewöhnungbedürftig und dann ungemein komfortabel.
+Zur Sammlung von Dateien haben wir zusätzlich einen Drive-Ordner verwendet.
+Zur Abgabe ist ein Push in dieses Repo geplant, sodass alle relevanten Dateien an einem Platz sind.
+
