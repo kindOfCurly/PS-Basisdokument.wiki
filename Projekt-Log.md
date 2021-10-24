@@ -388,3 +388,16 @@ Das Styling per markdown im Schreibfluss ist kurz gewöhnungbedürftig und dann 
 Zur Sammlung von Dateien haben wir zusätzlich einen Drive-Ordner verwendet.
 Zur Abgabe ist ein Push in dieses Repo geplant, sodass alle relevanten Dateien an einem Platz sind.
 
+**Ausblick und nächste Schritte**
+
+Neben dem entstehenden Imagefilm ist für das Vorhaben eines digitalen Basisdokuments im Zivilprozess in nächster Zeit vermutlich insegsamt viel Öffentlichkeitsarbeit zu leisten, um Akzeptanz und Konzeptverständnis bei allen betroffenen Personengruppen (vor allem auch auf Seiten der Ansält:innen) zu erreichen.
+Zur Konzeptvermittlung stellt unser Prototyp sicher einen guten Ausgangspunkt dar.
+
+Wenn das Projekt weiterhin verfolgt wird, schiene uns eine Erweiterung des Prototypen jedoch notwendig:
+
+- viele der angedachten Interaktionen sind zwar hier im Log festgehalten, aber aus Zeitmangel noch nicht umgesetzt
+- der Prototyp enthält nur ein einzelnes Beispielverfahren, das nicht sehr komplex ist
+- der "gesamte" Workflow von der Erstellung der Klageschrift bis zur richterlichen Arbeit am Dokument zur Verhandlungsvorbereitung kann im Prototypen nicht nachvollzogen werden (eine Zusammenführung der beiden entstandenen Prototypen scheint sinnvoll)
+- Axure ist nicht geeignet, um einen Prototypen mit allen geplanten Funktionen umzusetzen, sodass dazu ein weiteres Mal die Software gewechselt werden müsste
+- BEVOR jedoch eine neue Iteration des Prototypen umgesetzt wird, wäre natürlich eine ausführlichere Evaluation des bestehenden Prototypen sinnvoll
+
