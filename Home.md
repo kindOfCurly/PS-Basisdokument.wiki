@@ -9,7 +9,7 @@ Im Wiki sind folgende Informationen zu finden:
 **Projekt-Log**
 
 - [hier](https://github.com/kindOfCurly/PS-Basisdokument/wiki/Projekt-Log) ist das möglichst aktuelle Projekt-Log zu finden
-- das Projekt-Log dient der Dokumentation des Projekts
+- das Projekt-Log dient der Dokumentation des Projekts und bildet die Abgabe
 
 **Anforderungen**
 
