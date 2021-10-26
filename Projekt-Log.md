@@ -373,7 +373,7 @@ Eine typische Schwierigkeit, die teils zu Verzögerungen geführt hat, ist die e
 Die Treffen mit allen am Forschungsvorhaben beteiligten Personen waren zum Austausch und zur Planung des Vorgehens sehr wichtig, für detaillierte Rückmeldung zu unserer Arbeit aber oft ungeeignet.
 Dank des großen Engagement der beteiligten Richter:innen waren aber mehrfach Gespräch zu Anforderungen und Entwürfen möglich, sodass zu allen wichtigen Punkten Feedback eingeholt werden konnte.
 
-Neben Verzögerungen durch Termine ergab sich die größte Verzögerung durch unseren Wechsel der Prototyping-Software von figma zu Axure.
+Neben Verzögerungen durch Termine ergab sich die größte Verzögerung durch unseren Wechsel der Prototyping-Software von Figma zu Axure.
 Dieser Wechsel hat sich aus unserer Sicht aber gelohnt, weil im Axure-Prototypen einige Interaktionen umsetzbar waren, die in figma enormen Aufwand bedeutet hätten.
 Einige Limitierungen enthält Axure aber leider doch, sodass nicht alle geplanten Interaktionen umgesetzt sind (z.B. kann in Axure nicht auf das Markieren von Text reagiert werden).
 
@@ -390,7 +390,7 @@ Zur Abgabe ist ein Push in dieses Repo geplant, sodass alle relevanten Dateien a
 
 **Ausblick und nächste Schritte**
 
-Neben dem entstehenden Imagefilm ist für das Vorhaben eines digitalen Basisdokuments im Zivilprozess in nächster Zeit vermutlich insgesamt viel Öffentlichkeitsarbeit zu leisten, um Akzeptanz und Konzeptverständnis bei allen betroffenen Personengruppen (vor allem auch auf Seiten der Ansält:innen) zu erreichen.
+Neben dem entstehenden Imagefilm ist für das Vorhaben eines digitalen Basisdokuments im Zivilprozess in nächster Zeit vermutlich insgesamt viel Öffentlichkeitsarbeit zu leisten, um Akzeptanz und Konzeptverständnis bei allen betroffenen Personengruppen (vor allem auch auf Seiten der Anwält:innen) zu erreichen.
 Zur Konzeptvermittlung stellt unser Prototyp sicher einen guten Ausgangspunkt dar.
 Darüber hinaus kann unsere Methodik inklusive der entstandenen Teilergebnisse (z.B. User Stories bei der [Anforderungsanalyse](#Aufbereitung-der-Anforderungen-aus-den-Interviews)) bei weiterer Forschung am digitalen Basisdokument auch zukünftig als Hilfestellung dienen. Diese könnten beispielsweise in einem breiteren Kontext (größerer Korpus / mehr befragte Personen) erweitert werden. 
 
