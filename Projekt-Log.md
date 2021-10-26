@@ -190,7 +190,7 @@ _Optionen._ Als Richter:in stehen in der privaten Version des Basisdokuments ver
 
 In der rechten Spalte werden im ersten Reiter die Anmerkungen und Hinweise des:der Richter:in dargestellt. Sie können bearbeitet und gelöscht werden und sind ebenfalls mit Tags für Autorenschaft und Versionierung versehen. [Die Zuordnung der Kommentare zu einem SE oder einem SE-Paar wurde in diesem Sketch noch nicht klar vorgenommen.] Unabhängig von SE können auch "freie" Kommentare erstellt werden.
 Der zweite Reiter enthält die erstellen Lesezeichen (nach Nummer sortiert).
-Der dritte Reiter enthält hochgladene Dateien und die Option zum Hochladen von Dateien.
+Der dritte Reiter enthält hochgeladene Dateien und die Option zum Hochladen von Dateien.
 Am unteren Rand der rechten Spalte ist ein Menü zur Werkzeugauswahl: hier kann ein Werkzeug fix ausgewählt werden. Markierungen im Text werden dann mit der ausgewählten Formatierung versehen.
 
 ![BD_privat_Anmerkungen](https://user-images.githubusercontent.com/40853256/123603111-d4166c80-d7f9-11eb-9c93-ba4013974d1b.jpg)
@@ -200,7 +200,7 @@ Am unteren Rand der rechten Spalte ist ein Menü zur Werkzeugauswahl: hier kann 
 ![BD_privat_Dateien](https://user-images.githubusercontent.com/40853256/123603363-193a9e80-d7fa-11eb-8ace-d9b1f7e6b23f.jpg)
 
 Dieser Prototyp wurde mit allen am Projekt beteiligten Medieninformatiker:innen besprochen und dient als Grundlage für die Erstellung eines digitalen Prototypen.
-Der Foschungsgruppe wurden die Sketches zur Illustration der Arbeitsweise präsentiert.
+Der Forschungsgruppe wurden die Sketches zur Illustration der Arbeitsweise präsentiert.
 
 
 ## Digitale Umsetzung der Prototypen
@@ -251,7 +251,7 @@ Die Optionen eines einzelnen SE sind im nächsten Bild dargestellt: ein Menü zu
 
 Der figma-Prototy kann [hier](https://www.figma.com/proto/Yp2Cyo5CVLpqlLbJeYIv6C/Basisdokument?node-id=33%3A17&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=33%3A17&show-proto-sidebar=1) angeschaut und ausprobiert werden. Teilweise wurden Funktionen interaktiv umgesetzt, sodass bestimmte Elemente geklickt oder gehovered werden können.
 
-Die Umsetzung von Interaktivität, die für einen Prototypen essentiell ist, gestaltet sich in figma leider sehr schwierig. Zum einen kann pro Element nur eine Aktion ausgeführt werden (also z.B. entweder Klick oder Hover), zum anderen muss für jede Interaktion ein neuer Frame oder ein neues Layer den veränderten Zustand der Anwendung abbilden. 
+Die Umsetzung von Interaktivität, die für einen Prototypen essentiell ist, gestaltet sich in Figma leider sehr schwierig. Zum einen kann pro Element nur eine Aktion ausgeführt werden (also z.B. entweder Klick oder Hover), zum anderen muss für jede Interaktion ein neuer Frame oder ein neues Layer den veränderten Zustand der Anwendung abbilden. 
 Diese beiden Punkte werden bei komplexeren Interaktionen schnell zu konkreten Problemen - schon der simple Prototyp mit wenigen Aktionen enthält ca. 15 Frames und Layers.
 
 Um weitere Interaktionen umsetzen zu können, haben wir beschlossen für die weitere Arbeit zu [Axure](https://www.axure.com/) zu wechseln.
@@ -289,7 +289,7 @@ Die Präsentation der Ergebnisse erfolgte erneut über Mural. Die entstandenen S
 
 ### Prototyp II: Axure
 
-Die angesprochenenen Änderungen und neuen Ansätze wurden in einer letzten Iteration des Prototypen in [Axure](https://www.axure.com/) umgesetzt.
+Die angesprochenen Änderungen und neuen Ansätze wurden in einer letzten Iteration des Prototypen in [Axure](https://www.axure.com/) umgesetzt.
 
 Um den Prototypen mit sinnvollen Daten zu befüllen, haben wir in Zusammenarbeit mit Mitarbeitern des Lehrstuhls Prof. Althammer ein (recht simples) Beispielverfahren aufgearbeitet, das von einem beteiligten Richter zu Verfügung gestellt wurde.
 Anhand dieses Beispielverfahrens wird die Gegenüberstellung einzelner Sachverhaltselemente im Parteivortrag deutlich.
@@ -383,19 +383,20 @@ Zur Kommunikation im Projektteam haben wir einen Chat in Discord genutzt. Kommun
 Die zeitweise sehr regelmäßigen Sprechstunden haben wir als sehr positiv empfunden, bspw. um unkompliziert Absprachen zum weiteren Vorgehen zu treffen.
 
 Github als verwendetes Dokumentationstool hat für uns sehr gut funktioniert.
-Hier im wiki lassen sich alle textbasierten Informationen (mit Bildern) strukturiert auf verschiedenen Seiten sammeln.
-Das Styling per markdown im Schreibfluss ist kurz gewöhnungbedürftig und dann ungemein komfortabel.
+Hier im Wiki lassen sich alle textbasierten Informationen (mit Bildern) strukturiert auf verschiedenen Seiten sammeln.
+Das Styling per Markdown im Schreibfluss ist kurz gewöhnungsbedürftig und dann ungemein komfortabel.
 Zur Sammlung von Dateien haben wir zusätzlich einen Drive-Ordner verwendet.
 Zur Abgabe ist ein Push in dieses Repo geplant, sodass alle relevanten Dateien an einem Platz sind.
 
 **Ausblick und nächste Schritte**
 
-Neben dem entstehenden Imagefilm ist für das Vorhaben eines digitalen Basisdokuments im Zivilprozess in nächster Zeit vermutlich insegsamt viel Öffentlichkeitsarbeit zu leisten, um Akzeptanz und Konzeptverständnis bei allen betroffenen Personengruppen (vor allem auch auf Seiten der Ansält:innen) zu erreichen.
+Neben dem entstehenden Imagefilm ist für das Vorhaben eines digitalen Basisdokuments im Zivilprozess in nächster Zeit vermutlich insgesamt viel Öffentlichkeitsarbeit zu leisten, um Akzeptanz und Konzeptverständnis bei allen betroffenen Personengruppen (vor allem auch auf Seiten der Ansält:innen) zu erreichen.
 Zur Konzeptvermittlung stellt unser Prototyp sicher einen guten Ausgangspunkt dar.
+Darüber hinaus kann unsere Methodik inklusive der entstandenen Teilergebnisse (z.B. User Stories bei der Anforderungsanalyse) bei weiterer Forschung am digitalen Basisdokument auch zukünftig als Hilfestellung dienen. Diese könnten beispielsweise in einem breiteren Kontext (größerer Korpus / mehr befragte Personen) erweitert werden.
 
 Wenn das Projekt weiterhin verfolgt wird, schiene uns eine Erweiterung des Prototypen jedoch notwendig:
 
-- viele der angedachten Interaktionen sind zwar hier im Log festgehalten, aber aus Zeitmangel noch nicht umgesetzt
+- einige der angedachten Interaktionen sind zwar hier im Log festgehalten, aber aus Zeitmangel noch nicht umgesetzt
 - der Prototyp enthält nur ein einzelnes Beispielverfahren, das nicht sehr komplex ist
 - der "gesamte" Workflow von der Erstellung der Klageschrift bis zur richterlichen Arbeit am Dokument zur Verhandlungsvorbereitung kann im Prototypen nicht nachvollzogen werden (eine Zusammenführung der beiden entstandenen Prototypen scheint sinnvoll)
 - Axure ist nicht geeignet, um einen Prototypen mit allen geplanten Funktionen umzusetzen, sodass dazu ein weiteres Mal die Software gewechselt werden müsste
