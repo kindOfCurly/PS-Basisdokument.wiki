@@ -394,7 +394,7 @@ Neben dem entstehenden Imagefilm ist für das Vorhaben eines digitalen Basisdoku
 Zur Konzeptvermittlung stellt unser Prototyp sicher einen guten Ausgangspunkt dar.
 
 
-Darüber hinaus kann unsere Methodik inklusive der entstandenen Teilergebnisse (z.B. User Stories bei der [Anforderungsanalyse](#ANforderungserhebung)) auch  zukünftig, bei weiterer Forschung am digitalen Basisdokument, als Hilfestellung dienen. Diese könnten beispielsweise in einem breiteren Kontext (größerer Korpus / mehr befragte Personen) erweitert werden. 
+Darüber hinaus kann unsere Methodik inklusive der entstandenen "Teilergebnisse" (z.B. User Stories bei der [Anforderungsanalyse](#ANforderungserhebung)) auch  zukünftig, bei weiterer Forschung am digitalen Basisdokument, als Hilfestellung dienen. Erarbeitete Dokumente könnten beispielsweise in einem breiteren Kontext (größerer Korpus / mehr befragte Personen) erweitert werden. 
 
 Wenn das Projekt weiterhin verfolgt wird, schiene uns eine Erweiterung des Prototypen jedoch notwendig:
 
